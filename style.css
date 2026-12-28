@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-color: #007bff;
+    background-color: #134375;
     color: white;
     padding: 20px;
     text-align: center;
@@ -21,6 +21,18 @@ article {
     margin: 15px;
     padding: 20px;
     border-radius: 10px;
+}
+
+article a {
+    display: block;
+    color: #607286;
+    text-decoration: none;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
 }
 
 main {
