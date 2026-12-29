@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Read Notes</title>
-    <style>canvas { display: block; width: 100%; max-width: 800px; margin: 10px auto; }</style>
+    <style>canvas { display: block; width: 100%; max-width: 800px; margin: 10px auto; } @media print { body { display: none; } }
+        </style>
 </head>
 <body oncontextmenu="return false">
 
@@ -31,9 +32,7 @@
         } 
         catch (error) {
             box.textContent = "Error: " + error.message;
-        }
-       
-        
+        } 
     </script>
 </body>
 </html>
