@@ -14,6 +14,14 @@
 
     <main>
         <input type="search" id="search" placeholder="Search books...">
+        <div id="filter">
+            <button type="button" data-filter="" >All</button>
+            <button type="button" data-filter="ict" >ICT</button>
+            <button type="button" data-filter="chemistry" >Chemistry</button>
+            <button type="button" data-filter="physics" >Physics</button>
+            <button type="button" data-filter="mathematics" >Mathematics</button>
+            <button type="button" data-filter="biology" >Biology</button>
+        </div>
         <h2>Available Books</h2>
 
         <article>
@@ -69,6 +77,12 @@
                 article.style.display = title.includes(text) ? "block" : "none";
             });
             });
+            document.querySelectorALL("#filter button ").forEach(function (button){
+                button.addEventListener("click", function(){
+                    search.value = button.dataset.filter;
+                    search.dispatchEvent(new Event("input"));
+                })
+            })
     </script>
 </body>
 </html>
