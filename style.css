@@ -70,6 +70,17 @@ main #search {
     margin-bottom: 20px;
 }
 
+#filter button {
+    padding: 10px 15px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: #607286;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
 footer {
     text-align: center;
     padding: 15px;
