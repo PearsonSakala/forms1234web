@@ -49,6 +49,14 @@ main h2 {
     grid-column: 1 / -1;
 }
 
+main #search {
+    grid-column: 1 / -1;
+    padding: 10px;
+    font-size: 16px;
+    border:none;
+    border-radius: 5px;
+}
+
 footer {
     text-align: center;
     padding: 15px;
