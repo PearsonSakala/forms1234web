@@ -81,7 +81,24 @@ main #search {
     transition: background-color 0.2s;
 }
 
+
 footer {
     text-align: center;
     padding: 15px;
+}
+
+\--------------------------------------------DARK MODE-------------------------------------------------------------------------------------\
+body.dark {
+    background-color: #121212;
+    color: #f0f0f0;
+
+}
+
+body.dark article {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+
+body.dark article a {
+    color: #f0f0f0;
 }

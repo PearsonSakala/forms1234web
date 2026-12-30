@@ -10,6 +10,7 @@
 
     <header>
         <h1>FORM1234</h1>
+        <button type="button" id="themeButton">Dark mode</button>
     </header>
 
     <main>
@@ -77,12 +78,19 @@
                 article.style.display = title.includes(text) ? "block" : "none";
             });
             });
+
             document.querySelectorALL("#filter button ").forEach(function (button){
                 button.addEventListener("click", function(){
                     search.value = button.dataset.filter;
                     search.dispatchEvent(new Event("input"));
                 })
             })
+
+            document.getElementById("themeButton").addEventListener("click", function() {
+                document.body.classList.toggle("dark");
+                this.textContent = document.body.classList.contains("dark") ? "Light mode" : "Dark mode";
+            });
+
     </script>
 </body>
 </html>
