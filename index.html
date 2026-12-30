@@ -12,7 +12,21 @@
         <h1>FORM1234</h1>
         <button type="button" id="themeButton">Dark mode</button>
     </header>
-
+    <section id="quiz">
+        <h2>Quick Quiz: ICT</h2>
+        <p>1. What does ICT stand for?</p>
+        <button type="button" onclick="document.getElementById('result1').textContent = 'Correct!'">Information and Communication Technology</button>
+        <button type="button" onclick="document.getElementById('result1').textContent = 'Incorrect!'">International Computer Technology</button>
+        <p id="result1"></p>
+        <p>2. Which of the following is an example of ICT?</p>
+        <button type="button" onclick="document.getElementById('result2').textContent = 'Correct!'">Smartphone</button>
+        <button type="button" onclick="document.getElementById('result2').textContent = 'Incorrect!'">Calculator</button>
+        <p id="result2"></p>
+        <p>3. What is the primary purpose of ICT in education?</p>
+        <button type="button" onclick="document.getElementById('result3').textContent = 'Correct!'">To enhance learning and teaching</button>
+        <button type="button" onclick="document.getElementById('result3').textContent = 'Incorrect!'">To replace teachers</button>
+        <p id="result3"></p>
+    </section>
     <main>
         <input type="search" id="search" placeholder="Search books...">
         <div id="filter">

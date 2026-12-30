@@ -1,11 +1,41 @@
 // Search functionality
 const search = document.getElementById('search');
+const booksContainer = document.getElementById('books');
+const heading = document.querySelector('h2');
+let noResultsMsg = document.getElementById('noResults');
+
+ //  Create the message element if it doesn't exist 
+if (!noResultsMsg) {
+    noResultsMsg = document.createElement('p');
+    noResultsMsg.id = 'noResults';
+    noResultsMsg.textContent = 'No matching books  found.';
+    noResultsMsg.style.display = 'none'; // Hide it initially
+    noResultsMsg.style.textAlign = 'center';
+    noResultsMsg.style.margin = '20px';
+
+    // Insert it right after the "Available Books" heading 
+    document.querySelector('h2').insertAdjacentElement('afterend', noResultsMsg);
+}
+
 search.addEventListener('input', function() {
     const text = search.value.toLowerCase();
-    document.querySelectorAll("article").forEach(function (article){
+    let visibleCount = 0;
+
+    document.querySelectorAll("article").forEach(function (article) {
         const title = article.querySelector("h3").textContent.toLowerCase();
-        article.style.display = title.includes(text) ? "block" : "none";
+        const matches = title.includes(text);
+        article.style.display = matches ? "block" : "none";
+        if (matches) visibleCount++;
     });
+
+    // Show or hide the message
+     if (visibleCount === 0) {
+        heading.style.display = "none";
+        noResultsMsg.style.display = "block";
+    } else {
+        heading.style.display = "block";
+        noResultsMsg.style.display = "none";
+    }
 });
 
 // Filter buttons functionality

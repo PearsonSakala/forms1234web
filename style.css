@@ -98,7 +98,26 @@ footer {
     padding: 15px;
 }
 
-/*--------------------------------------------DARK MODE-------------------------------------------------------------------------------------*/
+#noResults {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 40px auto;
+    padding: 15px 20px;
+    background-color: #1e1e1e;
+    color: #aaa;
+    border-radius: 8px;
+    max-width: 300px;
+}
+
+body:not(.dark) #noResults {
+    background-color: #e0e0e0;
+    color: #555;
+}
+
+#quiz {
+    grid-column: 1 / -1;
+}
+/*--------------------------------------------DARK-MODE-----------------------------------------*/
 body.dark {
     background-color: #121212;
     color: #f0f0f0;
