@@ -81,13 +81,24 @@ main #search {
     transition: background-color 0.2s;
 }
 
+#themeButton {
+    padding: 10px 15px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: #607286;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
 
 footer {
     text-align: center;
     padding: 15px;
 }
 
-\--------------------------------------------DARK MODE-------------------------------------------------------------------------------------\
+/*--------------------------------------------DARK MODE-------------------------------------------------------------------------------------*/
 body.dark {
     background-color: #121212;
     color: #f0f0f0;
@@ -99,6 +110,56 @@ body.dark article {
     color: #f0f0f0;
 }
 
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p 
+body.dark article h2,
+body.dark article h3,
+body.dark article p,
 body.dark article a {
     color: #f0f0f0;
+}
+
+body.dark input::placeholder {
+    color:#aaa;
+}
+
+/* Category filter buttons */
+body.dark button {
+    background-color: #000000;
+    color: #504747;
+    border-color: #444;
+}
+
+/*  Buttons */
+body.dark button:not(#themeButton) {
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+    border: 1px solid #444;
+}
+
+
+
+/* Dark mode search bar */
+body.dark input[type="text"],
+body.dark input[type="search"],
+body.dark input {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #444;
+}
+
+body.dark input::placeholder {
+    color: #aaa;
+}
+
+/* Header */
+body.dark header {
+    background-color: #121212;
+}
+
+body.dark #themeButton {
+    background-color: #f0f0f0;
+    color: #121212;
 }
