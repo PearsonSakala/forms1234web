@@ -62,3 +62,6 @@ themeButton.addEventListener("click", function() {
     this.textContent = isDark ? "Light mode" : "Dark mode";
     localStorage.setItem("theme", isDark ? "dark" : "light");
 });
+
+// Closes the menu
+document.querySelectorAll('#menu a').forEach(link => link.onclick = () => document.getElementById("menu").open = false);

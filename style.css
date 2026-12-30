@@ -130,6 +130,10 @@ body:not(.dark) #noResults {
     font-weight: bold;
 }
 
+#menu .menu-box {
+    color: #222
+}
+
 #menu a {
     position: relative;
     display: block;
@@ -140,6 +144,7 @@ body:not(.dark) #noResults {
 }
 
 .menu-box {
+
     position : absolute;
     right: 0;
     z-index: 10;
@@ -147,6 +152,15 @@ body:not(.dark) #noResults {
     background-color: #f0f0f0;
     border-radius: 8px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+#menu summary {
+    list-style: none;
+}
+
+#about {
+    grid-column: 1 / -1;
 }
 /*--------------------------------------------DARK-MODE-----------------------------------------*/
 body.dark {
@@ -212,4 +226,12 @@ body.dark header {
 body.dark #themeButton {
     background-color: #f0f0f0;
     color: #121212;
+}
+
+body.dark #menu .menu-box {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+body.dark #menu a {
+    color: #f0f0f0;
 }
