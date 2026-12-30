@@ -10,95 +10,87 @@
 
     <header>
         <h1>FORM1234</h1>
-        <button type="button" id="themeButton">🌙</button>
+        <button type="button" id="themeButton" aria-label="Toggle dark mode">🌙</button>
         <details id="menu">
-            <summary>☰Menu</summary>
-            <div class=" menu-box">
-                <a href="index.html">Home</a>
+            <summary aria-label="Open menu">☰</summary>
+            <div class="menu-box">
+                <a href="#top">Home</a>
                 <a href="#filter">Books</a>
-            <a href="quiz.html">Quiz</a>
-            <a href="about.html">About</a>
+                <!-- <a href="#quiz">Quiz</a> -->
+                <a href="#about">About</a>
+                <button type="button" id="shareBtn">Share</button>
             </div>
         </details>
-    </header>
-    <!-- <section id="quiz">
-        <h2>Quick Quiz: ICT</h2>
-        <p>1. What does ICT stand for?</p>
-        <button type="button" onclick="document.getElementById('result1').textContent = 'Correct!'">Information and Communication Technology</button>
-        <button type="button" onclick="document.getElementById('result1').textContent = 'Incorrect!'">International Computer Technology</button>
-        <p id="result1"></p>
-        <p>2. Which of the following is an example of ICT?</p>
-        <button type="button" onclick="document.getElementById('result2').textContent = 'Correct!'">Smartphone</button>
-        <button type="button" onclick="document.getElementById('result2').textContent = 'Incorrect!'">Calculator</button>
-        <p id="result2"></p>
-        <p>3. What is the primary purpose of ICT in education?</p>
-        <button type="button" onclick="document.getElementById('result3').textContent = 'Correct!'">To enhance learning and teaching</button>
-        <button type="button" onclick="document.getElementById('result3').textContent = 'Incorrect!'">To replace teachers</button>
-        <p id="result3"></p>
-    </section> -->
 
-                                                        <!-- ABOUT SECTION -->
-    <section id="about">
-        <h2>About Form1234</h2>
-        <p>Form1234 is a website dedicated to providing educational resources for students in forms 1 to 4. Our goal is to make learning accessible and engaging for all students.</p>
-    </section>
-                                                            <!-- MAIN CONTENT -->
+        <!-- Hidden Share Modal -->
+        <div id="shareModal" class="share-modal" aria-hidden="true">
+            <div class="share-box">
+                <h3>Share this page</h3>
+                <a id="shareWhatsApp" target="_blank">WhatsApp</a>
+                <a id="shareFacebook" target="_blank">Facebook</a>
+                <button type="button" id="shareCopy">Copy Link</button>
+                <button type="button" id="shareClose">Close</button>
+            </div>
+        </div>
+    </header>
+
     <main>
         <input type="search" id="search" placeholder="Search books...">
         <div id="filter">
-            <button type="button" data-filter="" >All</button>
-            <button type="button" data-filter="ict" >ICT</button>
-            <button type="button" data-filter="chemistry" >Chemistry</button>
-            <button type="button" data-filter="physics" >Physics</button>
-            <button type="button" data-filter="mathematics" >Mathematics</button>
-            <button type="button" data-filter="biology" >Biology</button>
+            <button type="button" data-filter="">All</button>
+            <button type="button" data-filter="ict">ICT</button>
+            <button type="button" data-filter="chemistry">Chemistry</button>
+            <button type="button" data-filter="physics">Physics</button>
+            <button type="button" data-filter="mathematics">Mathematics</button>
+            <button type="button" data-filter="biology">Biology</button>
         </div>
         <h2>Available Books</h2>
 
         <article>
             <a href="viewer.html?file=ICT_Form_1_Notes.pdf">
-            <img src="images/ICT_Form_1_Notes.png" alt="ICT Form 1 Notes" width="100%">
-            <h3>ICT Form 1</h3>
-            <p>By Pearson Sakala</p>
-            <a href="viewer.html?file=ICT_Form_1_Notes.pdf" >View Notes</a>
+                <img src="images/ICT_Form_1_Notes.png" alt="ICT Form 1 Notes">
+                <h3>ICT Form 1</h3>
+                <p>By Pearson Sakala</p>
+            </a>
         </article>
 
         <article>
             <a href="viewer.html?file=ICT_Form_2_Notes.pdf">
-            <img src="images/ICT_Form_2_Notes.png" alt="ICT Form 2 Notes" width="100%">
-            <h3>ICT Form 2</h3>
-            <p>By Pearson Sakala</p>
-            <a href="viewer.html?file=ICT_Form_2_Notes.pdf" >View Notes</a>
+                <img src="images/ICT_Form_2_Notes.png" alt="ICT Form 2 Notes">
+                <h3>ICT Form 2</h3>
+                <p>By Pearson Sakala</p>
+            </a>
         </article>
 
         <article>
             <a href="viewer.html?file=Chemistry_Form_2_Term_1_Notes.pdf">
-            <img src="images/Chemistry_Form_2_Term_1.png" alt="Chemistry Form 2 Term 1" width="100%">
-            <h3>Chemistry Form 2 - Term 1</h3>
-            <p>By Pearson Sakala</p>
-            <a href="viewer.html?file=Chemistry_Form_2_Term_1_Notes.pdf" >View Notes</a>
+                <img src="images/Chemistry_Form_2_Term_1.png" alt="Chemistry Form 2 Term 1">
+                <h3>Chemistry Form 2 - Term 1</h3>
+                <p>By Pearson Sakala</p>
+            </a>
         </article>
 
         <article>
             <a href="viewer.html?file=Chemistry_Form_2_Term_2_Notes.pdf">
-            <img src="images/Chemistry_Form_2_Term_2.png" alt="Chemistry Form 2 Term 2" width="100%">
-            <h3>Chemistry Form 2 - Term 2</h3>
-            <p>By Pearson Sakala</p>
-            <a href="viewer.html?file=Chemistry_Form_2_Term_2_Notes.pdf" >View Notes</a>
+                <img src="images/Chemistry_Form_2_Term_2.png" alt="Chemistry Form 2 Term 2">
+                <h3>Chemistry Form 2 - Term 2</h3>
+                <p>By Pearson Sakala</p>
+            </a>
         </article>
 
         <article>
             <a href="viewer.html?file=Chemistry_Form_2_Term_3_Notes.pdf">
-            <img src="images/Chemistry_Form_2_Term_3.png" alt="Chemistry Form 2 Term 3" width="100%">
-            <h3>Chemistry Form 2 - Term 3</h3>
-            <p>By Pearson Sakala</p>
-            <a href="viewer.html?file=Chemistry_Form_2_Term_3_Notes.pdf">View Notes</a>
+                <img src="images/Chemistry_Form_2_Term_3.png" alt="Chemistry Form 2 Term 3">
+                <h3>Chemistry Form 2 - Term 3</h3>
+                <p>By Pearson Sakala</p>
+            </a>
         </article>
     </main>
 
     <footer>
-        <p>&copy; 2026 Form1234</p>
+        <p>&copy; 2026 Form1234 is a website dedicated to providing educational resources for students in forms 1 to 4. Our goal is to make learning accessible and engaging for all students.</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>

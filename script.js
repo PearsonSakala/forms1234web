@@ -59,9 +59,69 @@ if (localStorage.getItem("theme") === "dark") {
 themeButton.addEventListener("click", function() {
     document.body.classList.toggle("dark");
     const isDark = document.body.classList.contains("dark");
-    this.textContent = isDark ? "Light mode" : "Dark mode";
+    this.textContent = isDark ? "Light🌙" : "Dark🌙";
     localStorage.setItem("theme", isDark ? "dark" : "light");
 });
 
 // Closes the menu
 document.querySelectorAll('#menu a').forEach(link => link.onclick = () => document.getElementById("menu").open = false);
+
+// Share modal functionality
+document.addEventListener("DOMContentLoaded", () => {
+    const shareBtn = document.getElementById("shareBtn");
+    const shareModal = document.getElementById("shareModal");
+    const shareClose = document.getElementById("shareClose");
+    const shareWhatsApp = document.getElementById("shareWhatsApp");
+    const shareFacebook = document.getElementById("shareFacebook");
+    const shareCopy = document.getElementById("shareCopy");
+    const menu = document.getElementById("menu");
+
+    const pageUrl = encodeURIComponent(window.location.href);
+    const pageTitle = encodeURIComponent(document.title);
+
+    // Open share modal
+    shareBtn.addEventListener("click", () => {
+        shareWhatsApp.href = `https://wa.me/?text=${pageTitle}%20${pageUrl}`;
+        shareFacebook.href = `https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`;
+        shareModal.classList.add("active");
+        shareModal.setAttribute("aria-hidden", "false");
+        menu.removeAttribute("open"); // close dropdown
+    });
+
+    // Close share modal
+    shareClose.addEventListener("click", () => {
+        shareModal.classList.remove("active");
+        shareModal.setAttribute("aria-hidden", "true");
+    });
+
+    // Close modal when clicking outside
+    shareModal.addEventListener("click", (e) => {
+        if (e.target === shareModal) {
+            shareModal.classList.remove("active");
+            shareModal.setAttribute("aria-hidden", "true");
+        }
+    });
+
+    // Copy link
+    shareCopy.addEventListener("click", async () => {
+        try {
+            await navigator.clipboard.writeText(window.location.href);
+            shareCopy.textContent = "Copied!";
+            setTimeout(() => (shareCopy.textContent = "Copy Link"), 1500);
+        } catch {
+            alert("Could not copy link.");
+        }
+    });
+
+    // Close menu when a link is clicked
+    document.querySelectorAll("#menu a").forEach(link => {
+        link.addEventListener("click", () => menu.removeAttribute("open"));
+    });
+});
+
+// Close menu when clicking outside
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+    }
+});
