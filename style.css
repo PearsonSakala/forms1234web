@@ -365,104 +365,65 @@ body:not(.dark) #noResults {
 
 /* ------------------------ DARK MODE ------------------------ */
 
-body.dark {
-    background-color: #121212;
-    color: #f0f0f0;
-}
-
-body.dark article {
-    background-color: #1e1e1e;
-    color: #f0f0f0;
-}
-
-body.dark h1,
-body.dark h2,
-body.dark h3,
-body.dark p,
-body.dark article h2,
-body.dark article h3,
-body.dark article p,
-body.dark article a {
-    color: #f0f0f0;
-}
-
+body.dark,
 body.dark header {
-    background-color: #121212;
-    color: #f0f0f0;
+    background-color: #0b1020;
+    color: #f2ede4;
 }
 
-body.dark #themeButton {
-    background-color: #f0f0f0;
-    color: #121212;
+body.dark header,
+body.dark footer,
+body.dark article p {
+    border-color: #263047;
 }
 
-/* Dark mode buttons only */
+body.dark article,
+body.dark .badge,
+body.dark main #search,
 body.dark #filter button,
-body.dark button:not(#themeButton):not(#shareBtn) {
-    background-color: #2a2a2a;
-    color: #f0f0f0;
-    border: 1px solid #444;
-}
-
-body.dark #filter button:hover {
-    background-color: #3a3a3a;
-}
-
-body.dark #themeButton {
-    border: none;
-}
-
-body.dark input[type="text"],
-body.dark input[type="search"],
-body.dark input {
-    background-color: #1e1e1e;
-    color: #f0f0f0;
-    border: 1px solid #444;
-}
-
-body.dark input::placeholder {
-    color: #aaa;
-}
-
-body.dark #menu .menu-box {
-    background-color: #1e1e1e;
-    color: #f0f0f0;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
-}
-
-body.dark #menu a,
-body.dark #menu #shareBtn {
-    color: #f0f0f0;
-    background: none;
-    border: none;
-}
-
-body.dark #menu a:hover,
-body.dark #menu #shareBtn:hover {
-    background-color: rgba(255, 255, 255, 0.08);
-}
-
-/* Dark mode modal */
+body.dark #themeButton,
+body.dark #menu summary,
+body.dark #menu .menu-box,
 body.dark .share-box {
-    background: #1e1e1e;
-    color: #f0f0f0;
+    background-color: #121a2c;
+    border-color: #263047;
+    color: #f2ede4;
+}
+
+body.dark article a,
+body.dark #menu a,
+body.dark #menu #shareBtn,
+body.dark .brand {
+    color: #f2ede4;
+}
+
+body.dark .hero-text,
+body.dark .tags,
+body.dark .desc,
+body.dark article p,
+body.dark footer,
+body.dark #filter button {
+    color: #9aa3b5;
+}
+
+body.dark .hero-title span,
+body.dark h1 span,
+body.dark .brand span {
+    color: #f5a23c;
+}
+
+body.dark .tags span {
+    background-color: #46300f;
+    color: #f2ede4;
+}
+
+body.dark #filter button:hover,
+body.dark #filter button.active {
+    background-color: #f2ede4;
+    color: #0b1020;
 }
 
 body.dark #shareClose {
-    background: #333;
-    color: #f0f0f0;
-}
-
-body.dark #menu .menu-box button {
-    color: #f0f0f0;
-}
-
-body.dark #menu .menu-box button:hover {
-    background-color: rgba(255, 255, 255, 0.08);
-}
-
-body.dark button:not(#themeButton):not(#shareBtn) {
-    background-color: #2a2a2a;
-    color: #f0f0f0;
-    border: 1px solid #444;
+    background-color: #263047;
+    color: #f2ede4;
 }
