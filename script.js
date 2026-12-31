@@ -52,14 +52,14 @@ const themeButton = document.getElementById("themeButton");
 // Load saved theme on page load
 if (localStorage.getItem("theme") === "dark") {
     document.body.classList.add("dark");
-    themeButton.textContent = "Light🌙";
+    themeButton.textContent = "☀️";
 }
 
 // Toggle and save on click
 themeButton.addEventListener("click", function() {
     document.body.classList.toggle("dark");
     const isDark = document.body.classList.contains("dark");
-    this.textContent = isDark ? "Light🌙" : "Dark🌙";
+    this.textContent = isDark ? "☀️" : "🌙";
     localStorage.setItem("theme", isDark ? "dark" : "light");
 });
 
