@@ -1,9 +1,9 @@
 /* ------------------------ BODY & HEADER ------------------------ */
-
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #d6dbe2;
+    background-color: #faf8f3;
+    color: #14213d;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -13,16 +13,22 @@ header {
     display: flex;
     align-items: center;
     gap: 10px;
-    background-color: #041e3a;
-    color: white;
+    background-color: #faf8f3;
+    color: #14213d;
+    border-bottom: 1px solid #e4dfd4;
     padding: 10px 15px;
-    text-align: center;
     position: relative;
 }
 
 header h1 {
     margin: 0 auto 0 0;
+    font-size: 1.4rem;
 }
+
+header h1 span {
+    color: #f29a2e;
+}
+
 
 header a {
     color: aliceblue;
@@ -305,6 +311,7 @@ body.dark article a {
 
 body.dark header {
     background-color: #121212;
+    color: #f0f0f0;
 }
 
 body.dark #themeButton {
