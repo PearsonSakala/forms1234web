@@ -150,11 +150,11 @@ article a {
 
 article img {
     width: 100%;
-    aspect-ratio: 8 / 5;
-    object-fit: cover;
+    height: auto;
     border-radius: 12px;
     display: block;
 }
+
 
 article h3 {
     margin: 16px 8px 6px;
@@ -172,6 +172,27 @@ article:hover {
     box-shadow: 0 24px 48px -20px rgba(20, 33, 61, 0.3);
 }
 
+.tags {
+    margin: 14px 8px 0;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #5a6478;
+}
+
+.tags span {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background-color: #fdebcf;
+    color: #14213d;
+}
+
+.desc {
+    margin: 0 8px 14px;
+    color: #5a6478;
+    font-size: 0.95rem;
+}
 /* ------------------------ MENU ------------------------ */
 
 #menu {
@@ -237,23 +258,24 @@ article:hover {
 
 footer {
     margin-top: auto;
-    padding: 20px;
-    text-align: center;
-    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 30px 25px;
+    border-top: 1px solid #e4dfd4;
+    color: #5a6478;
 }
 
-footer a {
-    text-decoration: none;
-    color: inherit;
+.brand {
+    color: #14213d;
+    font-size: 1.3rem;
+    font-weight: 800;
 }
 
-footer a:hover {
-    text-decoration: underline;
-}
-
-footer p {
-    margin: 5px 0;
-    color: #607286;
+.brand span {
+    color: #f29a2e;
 }
 
 /* ------------------------ NO RESULTS ------------------------ */
