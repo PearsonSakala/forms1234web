@@ -41,6 +41,8 @@ search.addEventListener('input', function() {
 // Filter buttons functionality
 document.querySelectorAll("#filter button").forEach(function (button){
     button.addEventListener("click", function(){
+        document.querySelectorAll("#filter button").forEach(b => b.classList.remove("active"));
+        button.classList.add("active");
         search.value = button.dataset.filter;
         search.dispatchEvent(new Event("input"));
     });
@@ -62,9 +64,6 @@ themeButton.addEventListener("click", function() {
     this.textContent = isDark ? "☀️" : "🌙";
     localStorage.setItem("theme", isDark ? "dark" : "light");
 });
-
-// Closes the menu
-document.querySelectorAll('#menu a').forEach(link => link.onclick = () => document.getElementById("menu").open = false);
 
 // Share modal functionality
 document.addEventListener("DOMContentLoaded", () => {
@@ -125,7 +124,3 @@ document.addEventListener("click", (e) => {
         menu.removeAttribute("open");
     }
 });
-
-// Active button styling for filter buttons
-document.querySelectorAll("#filter button").forEach(b => b.classList.remove("active"));
-button.classList.add("active");
