@@ -125,3 +125,7 @@ document.addEventListener("click", (e) => {
         menu.removeAttribute("open");
     }
 });
+
+// Active button styling for filter buttons
+document.querySelectorAll("#filter button").forEach(b => b.classList.remove("active"));
+button.classList.add("active");

@@ -55,10 +55,12 @@ main h2 {
 
 main #search {
     grid-column: 1 / -1;
-    padding: 10px;
+    max-width: 640px;
+    padding: 16px 24px;
     font-size: 16px;
-    border: none;
-    border-radius: 5px;
+    border: 1px solid #e4dfd4;
+    border-radius: 40px;
+    background-color: white;
     box-sizing: border-box;
 }
 
@@ -105,13 +107,19 @@ main #search {
     margin-bottom: 10px;
 }
 #filter button {
-    padding: 8px 12px;
-    border: none;
+    padding: 10px 16px;
+    border: 1px solid #e4dfd4;
     border-radius: 20px;
-    background-color: #607286;
-    color: white;
+    background-color: white;
+    color: #5a6478;
+    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.2s;
+}
+
+#filter button:hover,
+#filter button.active {
+    background-color: #17264a;
+    color: white;
 }
 #themeButton {
     width: 40px;
@@ -122,9 +130,6 @@ main #search {
     cursor: pointer;
 }
 
-#filter button:hover {
-    background-color: #4a596a;
-}
 
 /* ------------------------ ARTICLE / CARDS ------------------------ */
 
