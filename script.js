@@ -52,7 +52,7 @@ const themeButton = document.getElementById("themeButton");
 // Load saved theme on page load
 if (localStorage.getItem("theme") === "dark") {
     document.body.classList.add("dark");
-    themeButton.textContent = "Light mode";
+    themeButton.textContent = "Light🌙";
 }
 
 // Toggle and save on click
