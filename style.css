@@ -62,6 +62,39 @@ main #search {
     box-sizing: border-box;
 }
 
+.hero {
+    grid-column: 1 / -1;
+    max-width: 640px;
+    padding: 30px 0 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid #e4dfd4;
+    border-radius: 20px;
+    background-color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.hero-title {
+    margin: 10px 0;
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-title span {
+    color: #f29a2e;
+}
+
+.hero-text {
+    color: #5a6478;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
 /* ------------------------ FILTER ------------------------ */
 
 #filter {
