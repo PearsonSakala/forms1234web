@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FORMS1234WEBSITE</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
 
@@ -12,13 +13,12 @@
         <h1>FORM<span>1234</span></h1>
         <button type="button" id="themeButton" aria-label="Toggle dark mode">🌙</button>
         <details id="menu">
-            <summary aria-label="Open menu">☰</summary>
+            <summary aria-label="Open menu"><i class="fa-solid fa-bars"></i></summary>
             <div class="menu-box">
-                <a href="#top">Home</a>
-                <a href="#filter">Books</a>
-                <!-- <a href="#quiz">Quiz</a> -->
-                <a href="#about">About</a>
-                <button type="button" id="shareBtn">Share</button>
+                <a href="#top"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#filter"><i class="fa-solid fa-book"></i> Books</a>
+                <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+                <button type="button" id="shareBtn"><i class="fa-solid fa-share-nodes"></i> Share</button>
             </div>
         </details>
 
@@ -26,10 +26,10 @@
         <div id="shareModal" class="share-modal" aria-hidden="true">
             <div class="share-box">
                 <h3>Share this page</h3>
-                <a id="shareWhatsApp" target="_blank">WhatsApp</a>
-                <a id="shareFacebook" target="_blank">Facebook</a>
-                <button type="button" id="shareCopy">🔗Copy Link</button>
-                <button type="button" id="shareClose">Close</button>
+                <a id="shareWhatsApp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                <a id="shareFacebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <button type="button" id="shareCopy"><i class="fa-solid fa-copy"></i>Copy Link</button>
+                <button type="button" id="shareClose"><i class="fa-solid fa-xmark"></i>Close</button>
             </div>
         </div>
     </header>
