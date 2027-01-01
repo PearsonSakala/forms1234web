@@ -26,10 +26,17 @@
         <div id="shareModal" class="share-modal" aria-hidden="true">
             <div class="share-box">
                 <h3>Share this page</h3>
-                <a id="shareWhatsApp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
-                <a id="shareFacebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-                <button type="button" id="shareCopy"><i class="fa-solid fa-copy"></i>Copy Link</button>
-                <button type="button" id="shareClose"><i class="fa-solid fa-xmark"></i>Close</button>
+                <a id="shareWhatsApp" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+
+                <a id="shareFacebook" target="_blank">
+                <i class="fa-brands fa-facebook"></i> Facebook</a>
+
+                <button type="button" id="shareCopy">
+                <i class="fa-solid fa-copy"></i> Copy Link</button>
+
+                <button type="button" id="shareClose">
+                <i class="fa-solid fa-xmark"></i> Close</button>
             </div>
         </div>
     </header>
@@ -108,8 +115,52 @@
     </main>
 
     <footer>
-        <div class="brand">FORM<span>1234</span></div>
-        <p id="about">Study notes by Pearson Sakala</p>
+    <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-col">
+            <div class="brand">FORM<span>1234</span></div>
+            <p class="footer-tagline">
+                Free, well-structured study notes for Forms 1 to 4. Making learning accessible and engaging for every student.
+            </p>
+            <span class="footer-badge">● 100% Free Resources</span>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+            <h4>Explore</h4>
+            <ul class="footer-links">
+                <li><a href="#top"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#filter"><i class="fa-solid fa-book"></i> Books</a></li>
+                <li><a href="#about"><i class="fa-solid fa-circle-info"></i> About</a></li>
+            </ul>
+        </div>
+
+        <!-- Connect Column -->
+        <div class="footer-col">
+            <h4>Get in Touch</h4>
+            <ul class="footer-links">
+                <li>
+                    <a href="https://wa.me/?text=https://pearsonsakala.github.io/forms1234web/" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Share on WhatsApp
+                    </a>
+                </li>
+                <li>
+                    <a href="#shareBtn" id="footerShareBtn">
+                        <i class="fa-solid fa-share-nodes"></i> Share Website
+                    </a>
+                </li>
+                <li id="about">
+                    <i class="fa-solid fa-user-pen"></i> By Pearson Sakala
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="footer-bottom">
+        <p>&copy; 2027 Form1234. All rights reserved.</p>
+        <p>Designed for Forms 1–4 Students</p>
+    </div>
     </footer>
 
     <script src="script.js"></script>
