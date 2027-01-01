@@ -389,18 +389,30 @@ footer {
     margin: 0;
 }
 
-/* --------MOBILE_RESPONSIVE_FOOTER---------------- */
+/* --------MOBILE_RESPONSIVE_FOOTER_AND_HEADER---------------- */
 @media (max-width: 768px) {
     .footer-grid {
         grid-template-columns: 1fr;
         gap: 25px;
     }
+
     .footer-bottom {
         flex-direction: column;
         text-align: center;
     }
-}
 
+    header {
+        padding: 10px 12px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding: 20px 0 10px;
+    }
+}
 /* ------------------------ NO RESULTS ------------------------ */
 
 #noResults {
