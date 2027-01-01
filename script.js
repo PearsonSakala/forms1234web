@@ -124,3 +124,18 @@ document.addEventListener("click", (e) => {
         menu.removeAttribute("open");
     }
 });
+
+// Favourites functionality
+const favorites = JSON.parse(localStorage.getItem("favorites") || "[]");
+document.querySelectorAll("article").forEach(function (article) {
+    const id = article.querySelector("h3").textContent;
+    const heart = document.createElement("button");
+    heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
+    article.appendChild(heart);
+    heart.onclick = function () {
+        heart.onclick = function () {
+            position === -1 ? favorites.push(id) : favorites.splice(position, 1);
+            localStorage.setItem("favorites", JSON.stringify(favorites));
+            heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
+            };
+            });
