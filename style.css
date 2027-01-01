@@ -545,15 +545,15 @@ body.dark #menu #shareBtn:hover {
     background-color: rgba(255, 255, 255, 0.08);
 }
 
+article button {margin: 12px 8px 4px; padding: 8px 14px; border: 1px solid #e4dfd4; border-radius: 20px;background: transparent; color: inherit; cursor: pointer; font-weight: bold; transition: background-color 0.2s ease, color 0.2s ease;}
+
 /* ---------------FOOTER------------ */
 body.dark .hero-text,
 body.dark .tags,
 body.dark .desc,
 body.dark article p,
 body.dark footer,
-body.dark #filter button {
-    color: #9aa3b5;
-}
+body.dark #filter button { color: #9aa3b5;}
 
 body.dark .hero-title span,
 body.dark h1 span,

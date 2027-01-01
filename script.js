@@ -133,9 +133,9 @@ document.querySelectorAll("article").forEach(function (article) {
     heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
     article.appendChild(heart);
     heart.onclick = function () {
-        heart.onclick = function () {
-            position === -1 ? favorites.push(id) : favorites.splice(position, 1);
-            localStorage.setItem("favorites", JSON.stringify(favorites));
-            heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
-            };
-            });
+        const position = favorites.indexOf(id);
+        position === -1 ? favorites.push(id) : favorites.splice(position, 1);
+        localStorage.setItem("favorites", JSON.stringify(favorites));
+        heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
+    };
+});
