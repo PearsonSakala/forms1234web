@@ -139,3 +139,10 @@ document.querySelectorAll("article").forEach(function (article) {
         heart.textContent = favorites.includes(id) ? "❤️ Saved" : "🤍 Save";
     };
 });
+
+// Saved books link functionality
+document.getElementById("savedLink").addEventListener("click", function () {
+    document.querySelectorAll("article").forEach(function (article) {
+        article.style.display = favorites.includes(article.querySelector("h3").textContent) ? "" : "none";
+    });
+    });
