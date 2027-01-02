@@ -17,8 +17,10 @@ if (!noResultsMsg) {
     document.querySelector('h2').insertAdjacentElement('afterend', noResultsMsg);
 }
 
+// Search input event listener
 search.addEventListener('input', function() {
     const text = search.value.toLowerCase();
+    noResultsMsg.textContent = "No matching books found.";
     let visibleCount = 0;
 
     document.querySelectorAll("article").forEach(function (article) {
@@ -145,4 +147,7 @@ document.getElementById("savedLink").addEventListener("click", function () {
     document.querySelectorAll("article").forEach(function (article) {
         article.style.display = favorites.includes(article.querySelector("h3").textContent) ? "" : "none";
     });
-    });
+    noResultsMsg.textContent = "No saved books yet.";
+    noResultsMsg.style.display = favorites.length === 0 ? "block" : "none";
+    heading.style.display = "";
+});
