@@ -433,20 +433,6 @@ body:not(.dark) #noResults {
     color: #555;
 }
 
-/* Make menu buttons look like links */
-/* #menu .menu-box button {
-    display: block;
-    width: 100%;
-    text-align: left;
-    background: none;
-    border: none;
-    padding: 10px 15px;
-    color: #607286;
-    font-size: 1rem;
-    cursor: pointer;
-    font-family: inherit;
-} */
-
 #menu .menu-box button:hover {
     background-color: rgba(0, 0, 0, 0.06);
 }
@@ -500,6 +486,62 @@ body:not(.dark) #noResults {
 #shareFacebook { background: #1877F2; color: white; font-weight: bold; }
 #shareCopy { background: #607286; color: white; }
 #shareClose { background: #ddd; color: #222; }
+
+/*-----------------SIGN UP----------------- */
+#signupForm {
+    width: min(360px, 90%);
+    margin: 60px auto;
+    padding: 28px;
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid #e4dfd4;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px -12px rgba(20, 33, 61, 0.2);
+    text-align: center;
+}
+
+#signupForm h2 {
+    margin-top: 0;
+}
+
+#signupForm p {
+    color: #5a6478;
+}
+
+#signupForm label {
+    display: block;
+    margin-top: 14px;
+    text-align: left;
+    font-weight: bold;
+}
+
+#signupForm input {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #e4dfd4;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#signupForm button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    border: 1px solid #17264a;
+    border-radius: 30px;
+    background: #17264a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#signupForm #loginButton {
+    margin-top: 10px;
+    background: white;
+    color: #17264a;
+}
 
 /* ------------------------ DARK MODE ------------------------ */
 
