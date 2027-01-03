@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - Form1234</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id ="signupForm">
+        <h2>Create an account</h2>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" minlength="8" name="password" required>
+
+        <button type="submit">Sign Up</button>
+        <button type="button" id="loginButton">Log in</button>
+        <p id="message"></p>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        const url = "https://ehhgeqbrjaalrheeeayy.supabase.co";
+        const key = "sb_publishable_gpHLmAIj7m_wipbWma34HQ_DdWPqbGs";
+        const client = window.supabase.createClient(url, key);
+        const form = document.getElementById("signupForm");
+        const message = document.getElementById("message");
+        form.addEventListener("submit", async function (event) {
+            event.preventDefault();
+            const { error } = await client.auth.signUp({ email: form.email.value, password: form.password.value });
+            message.textContent = error ? error.message : "Account created. You are signed in.";
+        });
+        document.getElementById("loginButton").addEventListener("click", async function () {
+            const { error } = await client.auth.signInWithPassword({ email: form.email.value, password: form.password.value });
+            message.textContent = error ? error.message : "You are logged in.";
+        });
+    </script>
+</body>
+</html>
